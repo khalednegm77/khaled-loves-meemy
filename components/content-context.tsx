@@ -57,8 +57,7 @@ const defaultContent = {
     to: "meemy",
     date: "20.10.2025",
     message:
-      'bosy b"a ya meemy ya meemy\n\nana m4 3aref abda" mneen bs bgd ana bhb a3ee4 kol haga m3aky w sa3at kteer awy bgd lma b"3od lwahdy bfdl afakar feh hyatna m3 b3d ezay m4 3aref at5ylha mn 8eerek bgd\n\nkhalas rsmt most"bly 3leeky enty b"eety a8la haga feh hyaty w kol hyaty b34" kol tafseela feky bgd mn as8arhom l akbarhom\n\nbhb dehkna w hezarna w mrazytna feh b3d tool el wa"t bhb habtl bhb el tefla el gwaky awy bgd\n\nw 3omry ma tl3t 4a5syty deh m3 7d 8erek bgd w bt3rfy ttl3eny mn aw7sh mood mmkn awslo feh sanya bgd\n\nenty geety khalyty 7yaty b\'t helwa awy w nesfsy akmla m3aky bgd w bhbk awy ya meemy bgd nefsy a3rf enty ezay helwa w gemale w hnyna keda ezay w ezay btkhleeny mbkon4 3ayez a"oom mn m3aky keda enty a7la w agmal haga 7aslet feh 7yaty w b4kor el sodfa el gm3tny beeky bgd ya a8la haga feh hyaty 3omry ma kont atkhyl eny mmkn at8yr 3l4an ardy hd keda w eny asha mn noomy ykoon awal haga bdwr 3leeha w akoon 3ayez ardeh b ay tare"a 3l4an bs mkhrhoo4 ana m4 3aref awsf hoby leeky ezay bs el mot"kd mno eny bhbk awy bgd w en hoby leeky byzeed kol youm 3n el "blo.',
-
+      'bosy b"a ya meemy ya meemy\n\nana m4 3aref abda" mneen bs bgd ana bhb a3ee4 kol haga m3aky w sa3at kteer awy bgd lma b"3od lwahdy bfdl afakar feh hyatna m3 b3d ezay m4 3aref at5ylha mn 8eerek bgd\n\nkhalas rsmt most"bly 3leeky enty b"eety a8la haga feh hyaty w kol hyaty b34" kol tafseela feky bgd mn as8arhom l akbarhom\n\nbhb dehkna w hezarna w mrazytna feh b3d tool el wa"t bhb habtl bhb el tefla el gwaky awy bgd\n\nw 3omry ma tl3t 4a5syty deh m3 7d 8erek bgd w bt3rfy ttl3eny mn aw7sh mood mmkn awslo feh sanya bgd\n\nenty geety khalyty 7yaty b\'t helwa awy w nesfsy akmla m3aky bgd w bhbk awy ya meemy bgd nefsy a3rf enty ezay helwa w gemale w hnyna keda ezay w ezay btkhleeny mbkon4 3ayez a"oom mn m3aky keda enty a7la w agmal haga 7aslet feh 7yaty w b4kor el sodfa el gm3tny beeky bgd ya a8la haga feh hyaty 3omry ma kont atkhyl eny mmkn at8yr 3l4an ardy hd keda w eny asha mn noomy ykoon awal haga bdwr 3leeha w akoon 3ayez ardeh b ay tare"a 3l4an bs mkhrhoo4 ana m4 3aref awsf hoby leeky ezay bs el mot"kd mno eny bhbk awy bgd w en hoby leeky byzeed kol youm 3n el "blo emy ana bgd bhbk awy w mb3rf4 atbst 8eer m3aky enty ahla haga 7slt feh hyaty mb3rf4 atsbst 8eer m3aky aslan mhd4 by3rf ytl3 el tefl el gwaya 8erek bgd ana 3omry ma kont m3 hd keda 8erek wla h3rf atl3 el 4akhsya deh m3 8erek bgd 7ta mbttl34 m3 so7aby wallahy enty w bs bgd ya rb nfdl m3 b3d tool el 3omr w mfee4 7aga tb3dna 3n b3d l en bgd bgd bgd m3ndee4 est3dad lw wahed feh el mya eny akhsrek wallahy enty a8la haga feh hyaty w kol hyaty.',
   },
   bucketlist: {
     subtitle: "Our dreams together",
@@ -71,7 +70,7 @@ const defaultContent = {
       { text: "Marry you", done: false, emoji: "💍" },
       { text: "Going to McDonald's on the wedding night with the dress", done: false, emoji: "🌙" },
       { text: "Honeymoon at Bali", done: false, emoji: "🌴" },
-      { text: "Walk at the garden", done: false, emoji: "🌸" },
+      { text: "Walk at the garden", done: true, emoji: "🌸" },
       { text: "Eating Pizza Hut", done: true, emoji: "🍕" },
       { text: "13/7 Prom together", done: false, emoji: "🎓" },
       { text: "30/6 Prom together", done: false, emoji: "🎓" },
