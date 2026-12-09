@@ -76,6 +76,7 @@ const defaultContent = {
       { text: "30/6 Prom together", done: false, emoji: "🎓" },
       { text: "Watching Elle3ba", done: false, emoji: "🎮" },
       { text: "Omha trda 3ny", done: false, emoji: "🤲" },
+      { text: "ya rb nrg3 l b3d", done: false, emoji: "💍" },
     ],
   },
   timeline: {
