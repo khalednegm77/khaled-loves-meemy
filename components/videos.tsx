@@ -23,6 +23,8 @@ const allVideos: { src: string; caption: string }[] = [
   { src: "/videos/VID-20260716-WA0081.mp4", caption: "Only us" },
   { src: "/videos/VID-20260716-WA0091.mp4", caption: "A memory in motion" },
   { src: "/videos/VID-20260716-WA0096.mp4", caption: "Forever a favorite" },
+  { src: "/videos/1000590520.mp4", caption: "A memory in motion" },
+  { src: "/videos/1000590533.mp4", caption: "Another favorite moment" },
 ]
 
 export function Videos() {
