@@ -27,7 +27,7 @@ const photos = [
   { src: "/photo/1000590528.jpg", caption: "ahla youm feh hyaty" },
   { src: "/photo/1000590530.jpg", caption: "mbtbst4 m3 hd adek bgd" },
 ]
-]
+
 
 export function Gallery() {
   const { content } = useContent()
