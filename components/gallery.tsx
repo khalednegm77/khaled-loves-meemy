@@ -24,6 +24,9 @@ const photos = [
   { src: "/photo/motion_photo_8239476918249932726.jpg", caption: "bhbkkk" },
   { src: "/photo/Snapchat-1797008326.jpg", caption: "mhd4 bywhshny adek bgd" },
   { src: "/photo/Snapchat-1931337413.jpg", caption: "bmoot feky ya meemy" },
+  { src: "/photo/1000590528.jpg", caption: "ahla youm feh hyaty" },
+  { src: "/photo/1000590530.jpg", caption: "mbtbst4 m3 hd adek bgd" },
+]
 ]
 
 export function Gallery() {
